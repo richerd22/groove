@@ -25,6 +25,8 @@ Independent cited field guide, 28,884 words, 200 sources, updated November 2026.
 - Everything on one page: https://groove.cold.fyi/all/
 
 ## Sister guides
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://run.cold.fyi/ - The Run: how touring works
 - https://finale.cold.fyi/ - The Finale: how fireworks work
 - https://beam.cold.fyi/ - The Beam: how laser shows work
 - https://flip.cold.fyi/ - The Flip: how sampling works
