@@ -148,4 +148,4 @@ a.s{font:400 .72rem/1 var(--f-mono);margin-left:.25rem}
 @media print{.mast,.tracks,.foot,.progress,.cta{display:none}}
 .tbl{overflow-x:auto;max-width:100%}.mod{min-width:0;max-width:100%}
 .dc td.k{overflow-wrap:normal;word-break:normal;hyphens:none}
-sup.fn+sup.fn::before{content:",";margin-right:.1em}
+sup.fn .fc{margin-right:.1em}
