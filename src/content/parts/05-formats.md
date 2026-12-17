@@ -80,5 +80,5 @@ None of this is new in spirit. In the mid-1960s Emory Cook ran a vacuum "microfu
 [^prs-atlas]: Atlas Records blog (Holly) - "How are vinyl picture discs made?" - 2022-06-20 - https://atlasrecords.co.uk/blogs/all-about-vinyl/how-are-vinyl-picture-discs-made-and-why-dont-they-sound-as-good-as-a-regular-record
 [^prs-hypebot]: Hypebot (Alana Bonilla, reposting Bobby Owsinski) - "Vinyl Record Pressing is finally improving" - 2025-01-23 - https://www.hypebot.com/vinyl-record-pressing-is-finally-improving.md
 [^prs-copper]: Copper, PS Audio (Larry Jaffee) - "A New Normal Was in Sight at Making Vinyl Europe 2024" - 2024-12-02 - https://www.psaudio.com/blogs/copper/a-new-normal-was-in-sight-at-making-vinyl-europe-2024
-[^prs-movacolor]: Movacolor - "The journey of Green Vinyl Records" - undated - https://www.movacolor.com/?p=7158
+[^prs-movacolor]: Movacolor - "The journey of Green Vinyl Records" - undated - https://www.movacolor.com/news/a-sustainable-solution-in-the-vinyl-industry/
 [^prs-wikiwand-press]: Wikipedia (via Wikiwand) - "Record press" - accessed 2026-11-12 - https://www.wikiwand.com/en/articles/Record_press
