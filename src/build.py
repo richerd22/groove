@@ -383,7 +383,7 @@ def section_page(i, s):
 def hub():
     t = seo.get("title", f"{NAME}: how a vinyl record gets made")
     d = seo.get("description", "")
-    lede = lede_html
+    lede = lede_html.replace('href="#src-', 'href="/sources/#src-')  # the front page has no source list of its own
     stats = f'<p class="stats"><b>{WORDS:,}</b> words · <b>{len(sections)}</b> tracks · <b>{len(nsrc)}</b> sources · <b>{len(runout)}</b> runout markings decoded · updated {UPDATED}</p>'
     ld = [{"@context": "https://schema.org", "@type": "WebSite", "name": NAME, "url": SITE + "/", "description": d, "inLanguage": "en",
            "publisher": {"@type": "Organization", "name": "Third Polar Arch", "url": "https://thirdpolararch.com"}},
