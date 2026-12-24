@@ -94,6 +94,7 @@ sup.fn{font:600 .6em/0 var(--f-mono);margin-left:.08em}sup.fn a{text-decoration:
 .col{overflow-wrap:anywhere}
 article table{width:100%;border-collapse:collapse;font-size:1rem;margin:1rem 0;display:block;overflow-x:auto}
 article th,article td{text-align:left;padding:.45rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
+article th,article td{overflow-wrap:normal}.dc th,.dc td{overflow-wrap:break-word}.layout>.col{width:100%}
 article th{font:600 .72rem/1.3 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
 blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:3px solid var(--gold);font-style:italic}
 .qa{margin:2.6rem 0;background:var(--paper);border-radius:14px;padding:1rem 1.3rem}.qa dt{font-weight:600;margin-top:.8rem}.qa dd{margin:.2rem 0 0}
@@ -119,7 +120,7 @@ blockquote{margin:1.4rem 0;padding:.2rem 0 .2rem 1.2rem;border-left:3px solid va
 .dc{width:100%;border-collapse:collapse;font-size:1rem}
 .dc th,.dc td{text-align:left;padding:.55rem .6rem;border-bottom:1px solid var(--line);vertical-align:top}
 .dc th{font:600 .68rem/1.3 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:#a99a86}
-.dc td.etch{font:500 1.45rem/1.1 var(--f-etch);color:#e8dccb;overflow-wrap:anywhere;min-width:7rem}
+.dc td.etch{font:500 1.45rem/1.1 var(--f-etch);color:#e8dccb;overflow-wrap:anywhere;min-width:7rem}@media (max-width:600px){.dc td.etch{font-size:1.08rem;min-width:8.4rem}}
 .dc .ex{font:400 .72rem/1.4 var(--f-mono);color:#a99a86;white-space:normal}
 .dc td.k{font:400 .72rem/1.4 var(--f-mono);color:#a99a86;text-transform:uppercase;letter-spacing:.06em}
 .dc tr.hide,.gl li.hide,.tl li.hide{display:none}
