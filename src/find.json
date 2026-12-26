@@ -1,0 +1,106 @@
+{
+ "name": "The Groove",
+ "titles": {
+  "dj": "Why DJs use Technics decks, scratching and timecode vinyl",
+  "formats": "Vinyl record sizes, speeds, 180 gram and colored vinyl",
+  "money": "What it costs to press a vinyl record, and who gets paid",
+  "next": "Vinyl record quiz and where to read more",
+  "planet": "Is vinyl bad for the planet? PVC, BioVinyl and streaming",
+  "world": "Where vinyl records are made: pressing plants by country",
+  "collecting": "Vinyl record grading, first pressings and Record Store Day",
+  "history": "History of the vinyl record: 78s, LPs, 45s and the revival"
+ },
+ "noticed": [
+  [
+   "There's writing scratched near the label",
+   "/runout/#what-is-the-dead-wax-and-why-is-anything-written-there"
+  ],
+  [
+   "The last song on the side sounds worse",
+   "/cutting/#why-does-the-end-of-a-side-sound-worse"
+  ],
+  [
+   "My record keeps skipping",
+   "/playing/#why-does-my-record-keep-skipping"
+  ],
+  [
+   "The sticker says 180 gram",
+   "/formats/#why-do-some-records-say-180-gram"
+  ],
+  [
+   "It cost $35",
+   "/money/#why-does-a-new-lp-cost-30-or-more"
+  ],
+  [
+   "There are nine versions of this album",
+   "/money/#why-are-there-so-many-versions-of-the-same-album"
+  ],
+  [
+   "The old one shattered",
+   "/history/#what-were-78s-made-of-and-why-do-they-shatter"
+  ],
+  [
+   "It took a year to arrive",
+   "/pressing/#why-did-records-take-so-long-to-make-in-2021"
+  ],
+  [
+   "Every club has the same turntable",
+   "/dj/#how-did-a-hi-fi-turntable-end-up-in-every-club"
+  ],
+  [
+   "It's marked VG+",
+   "/collecting/#how-does-record-grading-work"
+  ],
+  [
+   "One groove, two speakers",
+   "/playing/#how-does-one-groove-carry-two-channels"
+  ],
+  [
+   "Is the splatter one worse?",
+   "/formats/#does-colored-vinyl-sound-worse-than-black"
+  ]
+ ],
+ "headings": {
+  "dj": {
+   "how-many-were-sold": "How many Technics SL-1200 turntables were sold?",
+   "when-did-it-stop-and-when-did-it-come-back": "When did Technics stop making the SL-1200, and when did it come back?"
+  },
+  "formats": {
+   "what-are-the-standard-sizes": "What are the standard record sizes?"
+  },
+  "money": {
+   "what-is-the-minimum-order": "What is the minimum order for pressing vinyl?",
+   "how-long-does-pressing-take": "How long does it take to press a record?"
+  },
+  "planet": {
+   "do-these-records-sound-as-good": "Do records made without PVC sound as good?"
+  }
+ },
+ "also": {
+  "runout": {
+   "what-is-the-dead-wax-and-why-is-anything-written-there": "matrix number etching message scratched inner ring"
+  },
+  "playing": {
+   "why-does-static-matter": "crackle pop dust noise"
+  },
+  "cutting": {
+   "what-is-the-riaa-curve": "eq bass"
+  }
+ },
+ "nextdoor": {
+  "dj": [
+   {
+    "at": "who-invented-scratching-and-when",
+    "name": "The Flip",
+    "url": "https://flip.cold.fyi/breaks/#where-does-the-fresh-scratch-sound-come-from",
+    "text": "Where does the \"fresh\" scratch sound come from?"
+   },
+   {
+    "at": "how-did-a-hi-fi-turntable-end-up-in-every-club",
+    "name": "The Click",
+    "url": "https://click.cold.fyi/dj/#why-do-djs-use-the-technics-sl-1200-and-what-do-the-dots-mean",
+    "text": "Why do DJs use the Technics SL-1200, and what do the dots mean?"
+   }
+  ]
+ }
+}
