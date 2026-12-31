@@ -1,0 +1,6 @@
+/* readable text: 4.5 to 1 or better */
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) .primary{background-color:#c73d27}}:root[data-theme="light"] .primary{background-color:#c73d27}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .primary{background-color:#ba462f}}:root[data-theme="dark"] .primary{background-color:#ba462f}
+@media(prefers-color-scheme:light){:root:not([data-theme="dark"]) sup a{color:#be3a25}}:root[data-theme="light"] sup a{color:#be3a25}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) :is(.px-note,.px-note a){color:#847c71;opacity:1}}:root[data-theme="dark"] :is(.px-note,.px-note a){color:#847c71;opacity:1}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]) .tracks a.on .tt{color:#8c7c5d}}:root[data-theme="dark"] .tracks a.on .tt{color:#8c7c5d}
